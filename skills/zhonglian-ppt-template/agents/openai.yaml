@@ -1,0 +1,4 @@
+interface:
+  display_name: "中联固定模板PPT"
+  short_description: "严格套用固定中联模板生成目录、章节封面、正文和尾页"
+  default_prompt: "使用 $zhonglian-ppt-template 按固定中联模板创建结构化PPT，并清除模板中的红色制作备注。"
