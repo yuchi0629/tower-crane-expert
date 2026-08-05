@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔机标准"
+  short_description: "维护塔机标准体系并提供版本可追溯的标准范围与条文分析"
+  default_prompt: "使用 $tower-crane-standards 识别相关塔机标准，核对版本并提供可追溯的标准分析。"

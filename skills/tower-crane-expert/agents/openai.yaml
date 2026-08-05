@@ -1,4 +1,4 @@
 interface:
   display_name: "塔机专家"
-  short_description: "解读中联与波坦塔机样本，进行可追溯的性能与配置选型"
-  default_prompt: "使用 $tower-crane-expert 识别品牌与塔机类型，解读样本并完成可追溯选型。"
+  short_description: "统一判断塔机任务并调度样本、PPT、计算和标准子Skill"
+  default_prompt: "使用 $tower-crane-expert 判断任务类型，调用必要的专业子Skill并汇总最终结论。"

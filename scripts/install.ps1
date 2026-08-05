@@ -7,7 +7,12 @@ $ErrorActionPreference = 'Stop'
 $repositoryRoot = Split-Path -Parent $PSScriptRoot
 $sourceSkills = Join-Path $repositoryRoot 'skills'
 $codexSkills = [System.IO.Path]::GetFullPath($DestinationRoot)
-$skillNames = @('tower-crane-expert', 'zhonglian-ppt-template')
+$skillNames = @(
+    'tower-crane-expert',
+    'tower-crane-sample-reader',
+    'tower-crane-standards',
+    'zhonglian-ppt-template'
+)
 
 New-Item -ItemType Directory -Path $codexSkills -Force | Out-Null
 

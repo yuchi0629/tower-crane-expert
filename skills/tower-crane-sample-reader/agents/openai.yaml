@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔机样本解读"
+  short_description: "解读各品牌塔机样本并提供可追溯的性能选型与配置证据"
+  default_prompt: "使用 $tower-crane-sample-reader 解读目标塔机样本，按品牌和塔机类型加载规则并输出可追溯结论。"
